@@ -1,103 +1,162 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="index.js" defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Cassidy Beni is a New York City software engineer building interactive games, creative AI tools, and a Pok&eacute;mon card scanner.">
+    <meta name="theme-color" content="#f6f7f2">
+    <title>Cassidy Beni | Software Engineer</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="shortcut icon" href="assets/text-1616459807316.ico" type="image/x-icon">
-    <title>Cassidy Beni</title>
-
+    <script src="index.js" defer></script>
 </head>
-<body>
-    
-    <nav>
-        <ul class="nav">
-            <li><a href="#homepage">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="assets/Cassidy_Beni_Resume.docx.pdf" target="_blank">Resume</a></li>
-        </ul>
-    </nav>
-
-    <header id="homepage" class="homepage">
-        <img id="name" class="name" src="assets/text-1617070034949.png">
+<body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header shell">
+        <a class="brand" href="#top" aria-label="Cassidy Beni, back to top"><span aria-hidden="true">&#10035;</span> CB</a>
+        <nav class="site-nav" aria-label="Primary">
+            <a href="#projects">Work</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact <span aria-hidden="true">&#8600;</span></a>
+        </nav>
     </header>
-        
-        <section id="about" class="about">
-            <h2 id="aboutHeading">ABOUT</h2>
-
-            <div class="info">
-                <p>Hi, I'm Cassidy Beni, a New York City-based Software Engineer passionate about building creative, user-focused technology. My experience spans full-stack development, generative AI, and interactive web applications, with a focus on turning ideas into engaging digital experiences.<br><br>Through my work at BuzzFeed and the Pursuit fellowship, I've collaborated with engineers, designers, and editorial teams to develop AI-powered tools, experiment with emerging technologies, and bring consumer-facing products to life.<br><br>I enjoy exploring the intersection of technology and creativity, whether that's experimenting with generative AI, developing new applications, or finding innovative ways to solve problems. I'm always curious, eager to learn, and excited by opportunities to build things that make an impact.</p>
-                <img src="assets/Cassidy.png">
-            </div>
-        </section>
-
-        <section id="skills" class="skills">
-            <h2 id="skillsHeading">SKILLS</h2>
-
-        <div class="selectContainer">
-            <select id="select">
-                <option selected value="--">--</option>
-                <option value="all">all</option>
-                <option value="backend">backend</option>
-                <option value="frontend">frontend</option>
-            </select>
-        </div>
-
-            <div class="skillsImgs">
-                <div class="frontend">
-                    <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png">
-                    <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png">
-                    <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png">
-                    <img src="https://raw.githubusercontent.com/reduxjs/redux/master/logo/logo.png">
-                </div>
-
-                <div class="backend">
-                    <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png">
-                    <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg">
-                    <img src="https://symbols-electrical.getvecta.com/stencil_79/88_expressjs-icon.e62b12d489.jpg">
+    <main id="main" tabindex="-1">
+        <section class="hero shell" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow hero-label">Software Engineer <span aria-hidden="true">/</span> New York City</p>
+                <h1 id="hero-title">Cassidy Beni<span>.</span></h1>
+                <p class="intro">I build playful things for the web. At BuzzFeed, I turned readers&rsquo; ideas into songs and games. Now I&rsquo;m teaching a scanner to recognize Pok&eacute;mon cards.</p>
+                <div class="hero-actions">
+                    <a class="primary-link" href="#projects">Explore my work <span aria-hidden="true">&#8595;</span></a>
+                    <a class="text-link" href="assets/Cassidy_Beni_Resume.docx.pdf">R&eacute;sum&eacute; <span aria-hidden="true">&#8599;</span></a>
                 </div>
             </div>
+            <figure class="hero-portrait">
+                <img src="assets/Cassidy.png" alt="Cassidy Beni" width="405" height="498">
+                <figcaption class="eyebrow">Portrait</figcaption>
+            </figure>
         </section>
-
-
-    <section id="projects" class="projects">
-        <h2 id="projectsHeading">PROJECTS</h2>
-
-        <div class="project1">
-            <div class="description1">
-                <a id="calculator" href="https://cassidy-beni-calculator.netlify.app/" target="_blank">Simple Calculator</a>
-                <p>This is a Simple Calculator built with React and CSS that evaluates addition, subtraction, multiplication, and division expressions. <a href="https://github.com/cassidybeni/FSW-React-Calculator" target="_blank">Source Code</a></p>
+        <section class="section shell" id="projects" aria-labelledby="work-title">
+            <div class="section-heading">
+                <h2 id="work-title">Selected work</h2>
             </div>
-            <img src="assets/Calculator.gif">
-        </div>
-
-        <div class="project2">
-            <div class="description2">
-                <a id="p2title" href="https://react-youtube-project.netlify.app/" target="_blank">React YouTube</a>
-                <p>This project is a React application that allows the user to search for YouTube videos using the YouTube API, then choose a video from a list to watch. <a href="https://github.com/cassidybeni/React-YouTube" target="_blank">Source Code</a></p>
+            <div class="project-grid">
+                <article class="project">
+                    <div class="project-art project-media media-mint">
+                        <img src="assets/mint-discover.png" width="1600" height="890" loading="lazy" alt="Mint's Discover cards page showing search and filters above a grid of Pok&eacute;mon cards">
+                    </div>
+                    <p class="eyebrow project-meta">Independent / Computer vision</p>
+                    <h3>Mint</h3>
+                    <p>Photograph a Pok&eacute;mon card, confirm the match, and track each copy in your collection. I built the scanner and the tools for estimating sale proceeds.</p>
+                    <div class="project-actions">
+                        <details>
+                            <summary>Inside the scanner</summary>
+                            <p>I combined OCR with OpenCLIP image embeddings to rank 102 Base Set cards. With adaptive retries enabled, LangGraph gives uncertain scans one more pass.</p>
+                            <p>Across three runs totaling 3,060 warm local lookups, pgvector retrieval stayed under 1.2 ms at p95. That measures the database lookup alone.</p>
+                            <p>I tested private collection access with two staging accounts and verified seller authorization in eBay Sandbox. Inventory and offer tests used mocks.</p>
+                        </details>
+                        <a class="text-link" href="https://mint-fa9e.vercel.app/">Open Mint <span aria-hidden="true">&#8599;</span></a>
+                    </div>
+                </article>
+                <article class="project">
+                    <div class="project-art project-media media-country">
+                        <img src="assets/fellowship/1.png" width="376" height="544" loading="lazy" alt="Country Song Generator result with cover art and lyrics for Hello Kitty Nights in Tennessee">
+                        <button class="demo-control" type="button" data-demo="assets/fellowship/1.gif" data-title="Country Song Generator" aria-label="Play Country Song Generator demo" title="Play demo" hidden></button>
+                    </div>
+                    <p class="eyebrow project-meta">BuzzFeed / Generative audio</p>
+                    <h3>Country Song Generator</h3>
+                    <p>Choose a topic and a style. I built the experience that turns those two choices into lyrics, cover art and a playable song.</p>
+                    <div class="project-actions">
+                        <details>
+                            <summary>How I built it</summary>
+                            <p>The version shown here used GPT-4o for lyrics, FLUX 1.1 Pro for artwork and MiniMax Music-01 for audio. I later integrated FLUX.2 Pro and Lyria 3.</p>
+                        </details>
+                        <a class="text-link" href="https://www.buzzfeed.com/savannahdo/country-song-generator">View on BuzzFeed <span aria-hidden="true">&#8599;</span></a>
+                    </div>
+                </article>
+                <article class="project">
+                    <div class="project-art project-media media-tarot">
+                        <img src="assets/fellowship/18.png" width="392" height="544" loading="lazy" alt="Tarot Card Game opening screen with a spread of cards and a Pull a card button">
+                        <button class="demo-control" type="button" data-demo="assets/fellowship/18.gif" data-title="Tarot Card Game" aria-label="Play Tarot Card Game demo" title="Play demo" hidden></button>
+                    </div>
+                    <p class="eyebrow project-meta">BuzzFeed / Interactive storytelling</p>
+                    <h3>Tarot Card Game</h3>
+                    <p>Pick a card from a spread of more than 25. A 3D flip reveals the artwork, and a second tap opens your reading.</p>
+                    <div class="project-actions">
+                        <details>
+                            <summary>How I built it</summary>
+                            <p>I paired GPT-4o readings with artwork made using a fine-tuned Stable Diffusion model. The two-step reveal gives players a moment to look at the card before reading their fortune.</p>
+                        </details>
+                        <a class="text-link" href="https://www.buzzfeed.com/taylor_barraclough/oracle-card-game">View on BuzzFeed <span aria-hidden="true">&#8599;</span></a>
+                    </div>
+                </article>
+                <article class="project">
+                    <div class="project-art project-media media-tasty">
+                        <img src="assets/fellowship/14.png" width="376" height="544" loading="lazy" alt="Tasty Recipe Remixer showing ingredient choices and a replacement field">
+                        <button class="demo-control" type="button" data-demo="assets/fellowship/14.gif" data-title="Tasty Recipe Remixer" aria-label="Play Tasty Recipe Remixer demo" title="Play demo" hidden></button>
+                    </div>
+                    <p class="eyebrow project-meta">BuzzFeed / Creative tools</p>
+                    <h3>Tasty Recipe Remixer</h3>
+                    <p>What if you swapped one ingredient in a Tasty recipe? I built a tool that shows what the new dish might look like.</p>
+                    <div class="project-actions">
+                        <details>
+                            <summary>How I built it</summary>
+                            <p>I used GPT-4o to name the remixed recipe and FLUX 1.1 Pro to generate an image of the dish from the ingredient swap.</p>
+                        </details>
+                        <a class="text-link" href="https://www.buzzfeed.com/aaronhirsch/tastygeneratorcontest">View on BuzzFeed <span aria-hidden="true">&#8599;</span></a>
+                    </div>
+                </article>
+                <article class="project">
+                    <div class="project-art project-media media-ranking">
+                        <img src="assets/fellowship/3.png" width="376" height="624" loading="lazy" alt="Blind Ranking game asking players to place potato pierogi in one of seven slots">
+                        <button class="demo-control" type="button" data-demo="assets/fellowship/3.gif" data-title="Blind Ranking" aria-label="Play Blind Ranking demo" title="Play demo" hidden></button>
+                    </div>
+                    <p class="eyebrow project-meta">BuzzFeed / Games</p>
+                    <h3>Blind Ranking</h3>
+                    <p>Rank seven items one at a time. Each choice locks in before you see what comes next.</p>
+                    <div class="project-actions">
+                        <details>
+                            <summary>How I built it</summary>
+                            <p>I used Claude to generate themed lists and converted them to static JSON. That let the game load categories like potato dishes and Broadway shows without a model call during play.</p>
+                        </details>
+                        <a class="text-link" href="https://www.buzzfeed.com/aaronhirsch/blind-ranking-potato-dishes">View on BuzzFeed <span aria-hidden="true">&#8599;</span></a>
+                    </div>
+                </article>
+                <article class="project">
+                    <div class="project-art project-media media-sorting">
+                        <img src="assets/fellowship/sorting.png" width="854" height="819" loading="lazy" alt="Out of Sorts puzzle with four gadgets to arrange from lightest to heaviest">
+                    </div>
+                    <p class="eyebrow project-meta">HuffPost / Puzzle generation</p>
+                    <h3>Out of Sorts</h3>
+                    <p>I used Claude to generate over 13,000 sorting puzzles in advance for a daily game.</p>
+                    <div class="project-actions">
+                        <details>
+                            <summary>How the puzzles worked</summary>
+                            <p>Each JSON record contained a theme, category, sorting rule and four items in the correct order. Scheduling puzzles by date let the game serve a new challenge each day without waiting for a model response.</p>
+                        </details>
+                    </div>
+                </article>
             </div>
-            <img id="yt" src="assets/yt.gif">
+        </section>
+        <section class="section shell" id="experience" aria-labelledby="experience-title">
+            <div class="section-heading">
+                <div><p class="eyebrow section-index">Career</p><h2 id="experience-title">Experience</h2></div>
+                <a class="text-link" href="assets/Cassidy_Beni_Resume.docx.pdf">R&eacute;sum&eacute; <span aria-hidden="true">&#8599;</span></a>
+            </div>
+            <div class="job"><h3>BuzzFeed</h3><div><strong>AI Creative Resident &amp; AI Tech Fellow</strong><p>My fellowship projects reached about 94,000 views across seven or more AI experiences. As a resident, I built the Conjure signup flow and tools for testing Rat Race avatars in batches of 12.</p></div><p class="eyebrow job-date">Jan 2025 &ndash; Sep 2026</p></div>
+            <div class="job"><h3>Pursuit</h3><div><strong>Assistant Technical Coach</strong><p>Coached fellows through capstone projects, hackathons and mock technical interviews.</p></div><p class="eyebrow job-date">May &ndash; Dec 2024</p></div>
+            <div class="job"><h3>SEO</h3><div><strong>Teaching Assistant</strong><p>Taught 10 students how to build and test web apps using Python, SQL and Flask at Sponsors for Educational Opportunity.</p></div><p class="eyebrow job-date">May &ndash; Aug 2023</p></div>
+        </section>
+    </main>
+    <footer id="contact" class="site-footer">
+        <div class="shell footer-content">
+            <p class="eyebrow">Contact</p>
+            <h2>Get in touch.</h2>
+            <nav class="footer-nav" aria-label="Contact and social links">
+                <a href="https://github.com/cassidybeni">GitHub <span aria-hidden="true">&#8599;</span></a>
+                <a href="https://www.linkedin.com/in/cassidybeni/">LinkedIn <span aria-hidden="true">&#8599;</span></a>
+                <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">&#8593;</span></a>
+            </nav>
         </div>
-    </section>
-    
-    <section id="contact" class="contact">
-        <h2 id="contactHeading">CONTACT ME</h2>
-        <div class="contactInfo">
-            <p>Please feel free to contact me by email or connect with me on Linkedin or GitHub!</p>
-            <ul>
-                <li><a href="https://www.linkedin.com/in/cassidy-beni-9b2287118/" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a></li>
-                <li><a href="https://github.com/cassidybeni" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-4.466 19.59c-.405.078-.534-.171-.534-.384v-2.195c0-.747-.262-1.233-.55-1.481 1.782-.198 3.654-.875 3.654-3.947 0-.874-.312-1.588-.823-2.147.082-.202.356-1.016-.079-2.117 0 0-.671-.215-2.198.82-.64-.18-1.324-.267-2.004-.271-.68.003-1.364.091-2.003.269-1.528-1.035-2.2-.82-2.2-.82-.434 1.102-.16 1.915-.077 2.118-.512.56-.824 1.273-.824 2.147 0 3.064 1.867 3.751 3.645 3.954-.229.2-.436.552-.508 1.07-.457.204-1.614.557-2.328-.666 0 0-.423-.768-1.227-.825 0 0-.78-.01-.055.487 0 0 .525.246.889 1.17 0 0 .463 1.428 2.688.944v1.489c0 .211-.129.459-.528.385-3.18-1.057-5.472-4.056-5.472-7.59 0-4.419 3.582-8 8-8s8 3.581 8 8c0 3.533-2.289 6.531-5.466 7.59z"/></svg></a></li>
-                <li><a href="mailto:cebeni@buffalo.edu"><svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24"><path d="M0 3v18h24v-18h-24zm22 16l-6.526-6.618-3.445 3.483-3.418-3.525-6.611 6.66 5.051-8-5.051-6 10.029 7.446 9.971-7.446-4.998 6.01 4.998 7.99z"/></svg></a></li>
-            </ul>
-        </div>
-    </section>
-
-    <footer>© 2021 - Developed with ✌🏽 & 💖 by Cassidy Beni</footer>
+    </footer>
 </body>
 </html>
