@@ -101,30 +101,6 @@ h1 { font-size: 6.75rem; margin-block: 1rem; }
     box-shadow: 0 4px 12px #1d24202a;
 }
 .media-mint img { width: calc(100% - 1.5rem); height: auto; }
-.demo-control:not([hidden]) {
-    position: absolute;
-    inset: auto 0.65rem 0.65rem auto;
-    display: grid;
-    place-items: center;
-    width: 2.75rem;
-    height: 2.75rem;
-    padding: 0;
-    border: 1px solid white;
-    border-radius: 50%;
-    background: var(--ink);
-    color: white;
-    cursor: pointer;
-}
-.demo-control:hover, .demo-control.is-playing { background: var(--accent); }
-.demo-control::before {
-    content: '';
-    width: 0.85rem;
-    height: 0.95rem;
-    margin-left: 0.15rem;
-    background: currentColor;
-    clip-path: polygon(0 0, 100% 50%, 0 100%);
-}
-.demo-control.is-playing::before { width: 0.75rem; height: 0.75rem; margin-left: 0; clip-path: none; }
 
 .project > h3 { margin-top: 1rem; font-family: var(--display); font-weight: 400; }
 .project > p, details p, .job p:not(.job-date) { color: var(--muted); }

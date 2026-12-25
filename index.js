@@ -1,54 +1,37 @@
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const demos = new Map();
 
-function setDemoPlaying(demo, playing) {
+function updateDemo(demo) {
+    const playing = demo.visible && !demo.failed && !reducedMotion.matches;
     if (demo.playing === playing) return;
     demo.playing = playing;
-    const { button, image, poster, description } = demo;
-    const action = playing ? 'Stop' : 'Play';
-    image.alt = playing ? `${button.dataset.title} recorded walkthrough` : description;
-    image.src = playing ? button.dataset.demo : poster;
-    button.classList.toggle('is-playing', playing);
-    button.setAttribute('aria-label', `${action} ${button.dataset.title} demo`);
-    button.title = `${action} demo`;
+    const { media, image, poster, description } = demo;
+    image.alt = playing ? `${media.dataset.title} recorded walkthrough` : description;
+    image.src = playing ? media.dataset.demo : poster;
 }
 
-const demos = new Map();
 const observer = new IntersectionObserver(entries => {
     for (const { target, isIntersecting } of entries) {
         const demo = demos.get(target);
-        if (!isIntersecting) {
-            setDemoPlaying(demo, false);
-        } else if (!reducedMotion.matches && !demo.autoplayDisabled) {
-            setDemoPlaying(demo, true);
-        }
+        demo.visible = isIntersecting;
+        updateDemo(demo);
     }
 });
 
-reducedMotion.addEventListener('change', () => {
-    if (reducedMotion.matches) {
-        for (const demo of demos.values()) setDemoPlaying(demo, false);
-    }
-});
-
-for (const button of document.querySelectorAll('.demo-control')) {
-    const media = button.parentElement;
+for (const media of document.querySelectorAll('[data-demo]')) {
     const image = media.querySelector('img');
-    const demo = { button, image, poster: image.getAttribute('src'), description: image.alt, playing: false, autoplayDisabled: false };
-
-    button.addEventListener('click', () => {
-        demo.autoplayDisabled = demo.playing;
-        setDemoPlaying(demo, !demo.playing);
-    });
+    const demo = { media, image, poster: image.getAttribute('src'), description: image.alt, visible: false, playing: false, failed: false };
 
     image.addEventListener('error', () => {
         if (!demo.playing) return;
-        demo.autoplayDisabled = true;
-        setDemoPlaying(demo, false);
-        button.title = 'Demo unavailable. Try again.';
-        button.setAttribute('aria-label', `Retry ${button.dataset.title} demo`);
+        demo.failed = true;
+        updateDemo(demo);
     });
 
     demos.set(media, demo);
     observer.observe(media);
-    button.hidden = false;
 }
+
+reducedMotion.addEventListener('change', () => {
+    for (const demo of demos.values()) updateDemo(demo);
+});
