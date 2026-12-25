@@ -116,8 +116,9 @@ details p { margin: 0.45rem 0 0.65rem; max-width: 56ch; }
 .experience-section { background: #fce4d5; }
 .experience-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); align-items: start; gap: 2rem 3rem; }
 .experience-portrait { width: 100%; height: auto; border-radius: 8px; }
-.job { display: grid; grid-template-columns: minmax(6rem, 1fr) minmax(0, 3fr) minmax(8.5rem, auto); align-items: baseline; gap: 0.5rem 1.25rem; border-top: 1px solid var(--line); padding-block: 1rem; }
-.job h3 { font-size: 1.25rem; }
+.job { display: grid; grid-template-columns: minmax(max-content, 1fr) minmax(0, 3fr) minmax(8.5rem, auto); align-items: baseline; gap: 0.5rem 1.25rem; border-top: 1px solid var(--line); padding-block: 1rem; }
+.job h3 { display: flex; align-items: center; gap: 0.5rem; font-size: 1.25rem; }
+.job-logo { flex: none; border-radius: 4px; }
 .job p:not(.job-date) { margin-top: 0.15rem; }
 .job-date { text-align: right; color: var(--muted); }
 
